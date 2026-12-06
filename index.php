@@ -35,6 +35,7 @@ foreach ($persons as $person) {
 
 <body>
     <main>
+        <h1>Gestion des personnes</h1>
         <table border=1>
             <thead class="tabhead">
                 <tr>
