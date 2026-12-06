@@ -71,6 +71,10 @@ foreach ($persons as $person) {
             <button class="btn-del" onclick="window.location.href='formDelete.php'">
                 Supprimer
             </button>
+            <button class="btn-consol" id="tabconsole" onclick="window.location.href='dataJson.php'">
+                Console
+            </button>
+        </div>
     </main>
 
 </body>
