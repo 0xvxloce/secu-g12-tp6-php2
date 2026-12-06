@@ -15,12 +15,10 @@ main {
     background-color: white;
     border: 1px solid #e0e4ed;
     border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-    overflow: hidden;
 }
 h1 {
     text-align: center;
-    color: #2e6bef;
+    color: #017eba;
     margin-top: 30px;
 }
 
@@ -31,7 +29,7 @@ table {
 
 
 .tabhead {
-    background-color: #2e6bef;
+    background-color: #017eba;
     color: white;
 }
 
@@ -82,7 +80,7 @@ th {
     width: 17px;
     height: 17px;
     cursor: pointer;
-    accent-color: #2e6bef;
+    accent-color: #017eba;
 }
 
 
@@ -121,14 +119,11 @@ th {
 .btn-submit-add,
 .btn-cancel-add {
     display: inline-block;
-    background-color: #0073e6;
+    background-color: #017eba;
     color: white;
-    border: none;
+    border: 1px solid rgba(0, 0, 0, 0.199);
     padding: 12px 30px;
     font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    border-radius: 4px;
     text-decoration: none;
 }
 
@@ -138,42 +133,40 @@ th {
 
 .btn-submit-add:hover,
 .btn-cancel-add:hover {
-    background-color: #005bb5;
+    background-color: #004f74;
 }
 
 .btn-add, .btn-del, .btn-consol {
     height: 38px;
     padding: 0 18px;
-    border: none;
-    border-radius: 6px;
+    border: 1px solid rgba(0, 0, 0, 0.199);
     color: white;
     font-weight: bold;
     font-size: 14px;
-    cursor: pointer;
     transition: 0.2s;
 }
 
 
 .btn-add {
-    background-color: #3b9b62;
+    background-color: #1f6828;
 }
 
 .btn-add:hover {
-    background-color: #287b49;
+    background-color: #123f24;
 }
 
 
 .btn-del {
-    background-color: #e74c4c;
+    background-color: #e02020;
 }
 
 .btn-del:hover {
-    background-color: #c93636;
+    background-color: #a81717;
 }
 
   
 .btn-consol {
-    background-color: #e69a2e;
+    background-color: #e6992f;
 }
 
 .btn-consol:hover {

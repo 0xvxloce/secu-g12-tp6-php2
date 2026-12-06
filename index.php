@@ -62,18 +62,17 @@ foreach ($persons as $person) {
         </table>
         <div id="container_summary">
             <p id="p1">Nombre de lignes : <?php echo $lignes; ?></p>
-            <p id="p2">Total des points : <?php echo $points; ?></p>
+            <p id="p3">Total des points : <?php echo $points; ?></p>
         </div>
         <div class="btns-en-bas">
-            <button class="btn-add" onclick="window.location.href='formAdd.php'">
-                Ajouter
+            <button class="btn-consol" id="tabconsole" onclick="window.location.href='dataJson.php'">
+                Console Tableau
             </button>
-
-            <button class="btn-del" onclick="window.location.href='formDelete.php'">
+             <button class="btn-del" onclick="window.location.href='formDelete.php'">
                 Supprimer
             </button>
-            <button class="btn-consol" id="tabconsole" onclick="window.location.href='dataJson.php'">
-                Console
+            <button class="btn-add" onclick="window.location.href='formAdd.php'">
+                Ajouter
             </button>
         </div>
     </main>
