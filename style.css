@@ -1,0 +1,123 @@
+/* Tableau : pleine largeur, bordures fusionnées (une seule ligne entre cellules) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Conteneur du tableau : marge automatique à gauche/droite pour centrer */
+#table_container {
+    margin: 30px auto;
+
+}
+
+/* Police globale : Calibri en premier choix, sinon n'importe quelle police sans empattement */
+body {
+    font-family: Calibri, sans-serif;
+}
+/* Bouton "Trier par Points" (bleu foncé) */
+.btn-sort {
+    height: 30px;
+    background-color: rgb(7, 3, 204);
+    color: white;
+    font-weight: bold;
+    margin-left: 3px;
+    margin-top: 5px;
+}
+
+
+/* En-tête du tableau : fond bleu et texte blanc */
+.tabhead {
+    background-color: #2e6bef;
+    color: white;
+}
+
+/* Espace "Résumé" : fond gris, éléments répartis aux deux extrémités (flexbox) */
+#container_summary {
+    color: #787878;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-right: 50px;
+    padding-left: 50px;
+    background-color: #EFEFEF;
+    border: 1px solid black;
+    border-top: none;
+}
+
+/* Paragraphes du résumé : marges et espacements réduits */
+#container_summary p {
+    margin: 0 0 3px 0;
+    padding-bottom: 3px;
+    padding-top: 3px;
+
+
+}
+
+/* Formulaire de saisie : champs alignés horizontalement (flexbox) */
+#form_container {
+    display: flex;
+}
+
+/* Chaque groupe label + champ : espacement à gauche et texte en gras */
+.form_group {
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+/* Bouton "Ajouter" (vert) */
+.btn-add {
+    height: 30px;
+    background-color: rgb(74, 165, 74);
+    color: white;
+    font-weight: bold;
+    margin-left: 3px;
+    margin-top: 5px;
+
+}
+
+/* Bouton "Supprimer" (rouge) */
+.btn-del {
+    background-color: rgb(239, 67, 67);
+    color: white;
+    font-weight: bold;
+    height: 30px;
+    margin-right: 4px;
+}
+
+/* Bouton "Tableau Console" (orange) */
+.btn-consol {
+    background-color: rgb(223, 158, 39);
+    color: white;
+    font-weight: bold;
+    height: 30px;
+    margin-right: 4px;
+
+}
+/* Bouton "Modifier" (noir) */
+.btn-edit{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    font-weight: bold;
+    height: 30px;
+    margin-right: 4px;
+}
+/* Boutons du bas : alignés à droite (flexbox) */
+.btns-en-bas {
+    display: flex;
+    justify-content: end;
+    margin-bottom: 5px;
+    margin-top: 5px;
+
+}
+
+/* Champs de saisie du formulaire : hauteur et marge haute */
+.form_group input {
+    height: 22px;
+    margin-top: 5px;
+}
+
+/* Bordure grise autour de tout le conteneur (redéfinit #table_container, les règles se cumulent) */
+#table_container {
+    border: 1px solid gray;
+
+}
